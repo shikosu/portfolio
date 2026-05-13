@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "about": "À propos",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "name": "Téo Vidal",
+    "role": "Ingénieur Électronique",
+    "subtitle": "Hardware · Firmware · Software",
+    "description": "Conception de systèmes embarqués, circuits imprimés et solutions semiconducteurs. Du schématique à la mise en production.",
+    "cta_projects": "Voir mes projets",
+    "cta_cv": "Télécharger le CV",
+    "scroll": "Défiler"
+  },
+  "about": {
+    "title": "À propos",
+    "bio_1": "Ingénieur passionné par l'électronique, du niveau transistor à l'application système. Je conçois des solutions complètes alliant hardware robuste, firmware optimisé et interfaces logicielles.",
+    "bio_2": "Formé aux méthodes de conception VLSI et PCB, j'ai travaillé sur des projets allant des circuits analogiques basse consommation aux systèmes FPGA haute performance.",
+    "stats": {
+      "projects": "Projets réalisés",
+      "experience": "Ans d'expérience",
+      "chips": "PCB conçus",
+      "coffee": "Tasses de café"
+    },
+    "stats_values": {
+      "projects": "20+",
+      "experience": "5+",
+      "chips": "12",
+      "coffee": "∞"
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "filter_all": "Tous",
+    "filter_hardware": "Hardware",
+    "filter_firmware": "Firmware",
+    "filter_software": "Software",
+    "github": "GitHub",
+    "demo": "Démo",
+    "items": [
+      {
+        "id": 1,
+        "title": "Capteur IoT basse consommation",
+        "category": "Hardware",
+        "description": "Carte PCB 4 couches pour capteur environnemental alimenté par batterie. Autonomie 2 ans.",
+        "stack": ["KiCad", "STM32", "BLE", "Altium"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 2,
+        "title": "Driver FPGA pour bus haute vitesse",
+        "category": "Firmware",
+        "description": "Implémentation VHDL d'un contrôleur DDR3 sur Xilinx Artix-7. 800 Mbps validés.",
+        "stack": ["VHDL", "Xilinx", "DDR3", "Vivado"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 3,
+        "title": "Oscilloscope numérique embarqué",
+        "category": "Firmware",
+        "description": "Oscilloscope 2 voies 100 MSa/s sur STM32H7. Interface tactile, export CSV.",
+        "stack": ["C", "STM32H7", "DMA", "LVGL"],
+        "github": "#",
+        "demo": "#",
+        "image": null
+      },
+      {
+        "id": 4,
+        "title": "Outil d'analyse de netlists",
+        "category": "Software",
+        "description": "Parser Python pour netlists SPICE. Détection automatique de violations de règles de design.",
+        "stack": ["Python", "NetworkX", "Pandas", "CLI"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 5,
+        "title": "Convertisseur DC-DC haute efficacité",
+        "category": "Hardware",
+        "description": "Buck-boost 95% rendement pour application embarquée. Simulation LTspice + validation.",
+        "stack": ["Altium", "LTspice", "Power", "SMD"],
+        "github": null,
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 6,
+        "title": "RTOS temps réel pour contrôle moteur",
+        "category": "Firmware",
+        "description": "FreeRTOS sur ARM Cortex-M4. Contrôle FOC brushless avec boucle à 10 kHz.",
+        "stack": ["FreeRTOS", "C", "CAN", "Motor FOC"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      }
+    ]
+  },
+  "skills": {
+    "title": "Compétences",
+    "groups": {
+      "hardware": {
+        "label": "Hardware",
+        "items": ["Altium Designer", "KiCad", "LTspice", "Cadence", "PCB Design", "Signal Integrity", "Power Electronics", "SPICE"]
+      },
+      "firmware": {
+        "label": "Firmware",
+        "items": ["C / C++", "VHDL", "Verilog", "FreeRTOS", "STM32", "FPGA", "CAN / SPI / I2C", "Embedded Linux"]
+      },
+      "software": {
+        "label": "Software",
+        "items": ["Python", "Git", "Docker", "CI/CD", "MATLAB", "LabVIEW", "Linux", "Bash"]
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Un projet, une opportunité ou juste pour échanger ?",
+    "name_label": "Nom",
+    "name_placeholder": "Jean Dupont",
+    "email_label": "Email",
+    "email_placeholder": "jean@exemple.fr",
+    "message_label": "Message",
+    "message_placeholder": "Bonjour, je souhaite...",
+    "send": "Envoyer",
+    "sending": "Envoi...",
+    "cv_fr": "CV Français",
+    "cv_en": "CV English",
+    "download_cv": "Télécharger le CV"
+  },
+  "footer": {
+    "made_with": "Conçu avec passion",
+    "rights": "Tous droits réservés"
+  }
+}

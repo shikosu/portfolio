@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Téo Vidal",
+    "role": "Electronics Engineer",
+    "subtitle": "Hardware · Firmware · Software",
+    "description": "Designing embedded systems, printed circuit boards and semiconductor solutions. From schematic to production.",
+    "cta_projects": "View my projects",
+    "cta_cv": "Download Resume",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "title": "About",
+    "bio_1": "An engineer passionate about electronics, from transistor level to system application. I design complete solutions combining robust hardware, optimized firmware and software interfaces.",
+    "bio_2": "Trained in VLSI and PCB design methodologies, I have worked on projects ranging from low-power analog circuits to high-performance FPGA systems.",
+    "stats": {
+      "projects": "Projects completed",
+      "experience": "Years of experience",
+      "chips": "PCBs designed",
+      "coffee": "Cups of coffee"
+    },
+    "stats_values": {
+      "projects": "20+",
+      "experience": "5+",
+      "chips": "12",
+      "coffee": "∞"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "filter_all": "All",
+    "filter_hardware": "Hardware",
+    "filter_firmware": "Firmware",
+    "filter_software": "Software",
+    "github": "GitHub",
+    "demo": "Demo",
+    "items": [
+      {
+        "id": 1,
+        "title": "Low-power IoT Sensor",
+        "category": "Hardware",
+        "description": "4-layer PCB for battery-powered environmental sensor. 2-year battery life.",
+        "stack": ["KiCad", "STM32", "BLE", "Altium"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 2,
+        "title": "FPGA High-speed Bus Driver",
+        "category": "Firmware",
+        "description": "VHDL implementation of a DDR3 controller on Xilinx Artix-7. Validated at 800 Mbps.",
+        "stack": ["VHDL", "Xilinx", "DDR3", "Vivado"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 3,
+        "title": "Embedded Digital Oscilloscope",
+        "category": "Firmware",
+        "description": "2-channel 100 MSa/s oscilloscope on STM32H7. Touch interface, CSV export.",
+        "stack": ["C", "STM32H7", "DMA", "LVGL"],
+        "github": "#",
+        "demo": "#",
+        "image": null
+      },
+      {
+        "id": 4,
+        "title": "Netlist Analysis Tool",
+        "category": "Software",
+        "description": "Python parser for SPICE netlists. Automatic detection of design rule violations.",
+        "stack": ["Python", "NetworkX", "Pandas", "CLI"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 5,
+        "title": "High-efficiency DC-DC Converter",
+        "category": "Hardware",
+        "description": "95% efficiency buck-boost for embedded applications. LTspice simulation + validation.",
+        "stack": ["Altium", "LTspice", "Power", "SMD"],
+        "github": null,
+        "demo": null,
+        "image": null
+      },
+      {
+        "id": 6,
+        "title": "Real-time RTOS Motor Control",
+        "category": "Firmware",
+        "description": "FreeRTOS on ARM Cortex-M4. Brushless FOC control with 10 kHz loop.",
+        "stack": ["FreeRTOS", "C", "CAN", "Motor FOC"],
+        "github": "#",
+        "demo": null,
+        "image": null
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "groups": {
+      "hardware": {
+        "label": "Hardware",
+        "items": ["Altium Designer", "KiCad", "LTspice", "Cadence", "PCB Design", "Signal Integrity", "Power Electronics", "SPICE"]
+      },
+      "firmware": {
+        "label": "Firmware",
+        "items": ["C / C++", "VHDL", "Verilog", "FreeRTOS", "STM32", "FPGA", "CAN / SPI / I2C", "Embedded Linux"]
+      },
+      "software": {
+        "label": "Software",
+        "items": ["Python", "Git", "Docker", "CI/CD", "MATLAB", "LabVIEW", "Linux", "Bash"]
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "A project, an opportunity, or just want to chat?",
+    "name_label": "Name",
+    "name_placeholder": "John Doe",
+    "email_label": "Email",
+    "email_placeholder": "john@example.com",
+    "message_label": "Message",
+    "message_placeholder": "Hello, I'd like to...",
+    "send": "Send",
+    "sending": "Sending...",
+    "cv_fr": "CV Français",
+    "cv_en": "CV English",
+    "download_cv": "Download Resume"
+  },
+  "footer": {
+    "made_with": "Designed with passion",
+    "rights": "All rights reserved"
+  }
+}
